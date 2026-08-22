@@ -1,4 +1,4 @@
-# NordicBridge AI
+# IndoFinn AI
 
 A relocation companion MVP helping Indian professionals move to Finland with personalized, official-sourced guidance.
 

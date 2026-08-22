@@ -2,7 +2,7 @@
   <div class="chat-container">
     <div class="chat-history">
       <div v-if="qaHistory.length === 0" class="empty-state">
-        <h2>Welcome to NordicBridge AI</h2>
+        <h2>Welcome to IndoFinn AI</h2>
         <p>Ask any question about relocating to Finland and get answers with official sources.</p>
         <p class="examples-title">Try asking:</p>
         <ul>

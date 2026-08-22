@@ -5,7 +5,7 @@
       <div class="bg-white rounded-lg shadow-lg p-8 sm:p-12">
         <div class="text-5xl mb-4">🌉</div>
         <h2 class="text-4xl font-bold text-slate-900 mb-4">
-          Welcome to NordicBridge AI
+          Welcome to IndoFinn AI
         </h2>
         <p class="text-lg text-slate-600 mb-8">
           Your personalized companion for relocating from India to Finland.
@@ -81,7 +81,7 @@
       <div class="bg-yellow-50 border border-yellow-200 rounded-lg p-6">
         <h3 class="font-semibold text-yellow-900 mb-2">Important Disclaimer</h3>
         <p class="text-sm text-yellow-800">
-          NordicBridge AI is an information companion, not a replacement for
+          IndoFinn AI is an information companion, not a replacement for
           official advice. Always verify requirements with responsible
           authorities. We do not collect sensitive data or submit applications
           on your behalf.

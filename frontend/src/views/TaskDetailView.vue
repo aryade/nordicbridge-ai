@@ -111,7 +111,7 @@
       <div class="bg-blue-50 border border-blue-200 rounded-lg p-6">
         <p class="text-sm text-blue-900">
           <span class="font-semibold">Disclaimer:</span> This information is for guidance only. Always verify with official
-          authorities for the most current requirements and procedures. NordicBridge AI does not submit applications or
+          authorities for the most current requirements and procedures. IndoFinn AI does not submit applications or
           guarantee outcomes.
         </p>
       </div>
@@ -128,7 +128,7 @@
           @click="askAboutTask"
           class="flex-1 px-6 py-3 bg-purple-600 text-white font-semibold rounded-lg hover:bg-purple-700 transition-colors"
         >
-          💬 Ask NordicBridge
+          💬 Ask IndoFinn
         </button>
         <button
           @click="goBack"
@@ -225,6 +225,9 @@ function goBack() {
 }
 
 function markAsComplete() {
+  if (task.value) {
+    store.markTaskComplete(task.value.id)
+  }
   goBack()
 }
 

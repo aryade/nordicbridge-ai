@@ -5,7 +5,7 @@ test('welcome page loads and displays key elements', async ({ page }) => {
 
   // Check for title
   const title = page.locator('h2')
-  await expect(title).toContainText('Welcome to NordicBridge AI')
+  await expect(title).toContainText('Welcome to IndoFinn AI')
 
   // Check for CTA button
   const ctaButton = page.locator('button:has-text("Start Your Roadmap")')
@@ -18,7 +18,7 @@ test('welcome page loads and displays key elements', async ({ page }) => {
   await expect(officialSourcesCard).toBeVisible()
 
   // Check for disclaimer
-  const disclaimer = page.locator('text=NordicBridge AI is an information companion')
+  const disclaimer = page.locator('text=IndoFinn AI is an information companion')
   await expect(disclaimer).toBeVisible()
 })
 

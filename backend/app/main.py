@@ -10,12 +10,13 @@ from app.config import get_settings, setup_logging
 from app.models import HealthResponse, UserProfile, Roadmap, QAResponse, QAListResponse, StatsResponse, QAPair
 from app.services.roadmap_generator import generate_roadmap
 from app.services import qa_service, learning_service
+from app.mock_data import get_mock_user
 
 setup_logging()
 logger = logging.getLogger(__name__)
 
 app = FastAPI(
-    title="NordicBridge AI",
+    title="Bridge AI",
     description="Relocation companion for Indian professionals moving to Finland",
     version="0.1.0",
 )
@@ -76,14 +77,14 @@ class LearningInput(BaseModel):
 
 @app.on_event("startup")
 async def startup_event():
-    logger.info("NordicBridge AI backend starting...")
+    logger.info("IndoFinn AI backend starting...")
     logger.info(f"CORS enabled for: {settings.frontend_url}")
 
 
 @app.get("/")
 async def root():
     return {
-        "app": "NordicBridge AI",
+        "app": "IndoFinn AI",
         "version": "0.1.0",
         "message": "Welcome! Start with /health or /docs for API documentation.",
     }
@@ -96,6 +97,35 @@ async def health_check():
         version="0.1.0",
         message="Backend is running. Ready to assist with your relocation journey!",
     )
+
+
+@app.get("/demo/user/{user_type}", response_model=UserProfile)
+async def get_demo_user(user_type: str = "student"):
+    """Get a mock user profile for demo purposes. Options: 'student' or 'professional'."""
+    user = get_mock_user(user_type)
+    logger.info(f"Demo user requested: {user_type}")
+    return user
+
+
+@app.get("/demo/users")
+async def list_demo_users():
+    """List all available demo users for hackathon presentation."""
+    return {
+        "demo_users": {
+            "student": {
+                "description": "Graduate student, solo, arriving in ~6 weeks to Helsinki, studying",
+                "language_level": "beginner",
+                "residence_permit": "applied",
+                "family_status": "solo"
+            },
+            "professional": {
+                "description": "Tech professional with spouse, arriving in ~3 months to Espoo, work permit approved",
+                "language_level": "intermediate",
+                "residence_permit": "approved",
+                "family_status": "spouse"
+            }
+        }
+    }
 
 
 @app.post("/roadmap", response_model=Roadmap)

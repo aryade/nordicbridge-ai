@@ -2,7 +2,7 @@
   <div class="chat-view">
     <header class="chat-header">
       <div class="header-content">
-        <h1>NordicBridge Chat</h1>
+        <h1>IndoFinn Chat</h1>
         <p>Ask any questions about relocating to Finland</p>
       </div>
       <div class="nav-links">

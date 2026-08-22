@@ -246,5 +246,31 @@
     "admin_notes": "",
     "task_id": "housing_01",
     "phase": "before_arrival"
+  },
+  {
+    "id": "qa_b30df726",
+    "question": "II want to move my Indian driving license to finland",
+    "answer": "As an Indian license holder, you **cannot directly exchange** your Indian driving license for a Finnish one \u2014 you will need to pass the Finnish driving test (theory + practical) to obtain a Finnish license. However, you can use your valid Indian driving license in Finland temporarily while studying, and it's recommended to get an **International Driving Permit (IDP)** in India before moving.\n\nFor full details on the process, visit [Traficom](https://www.traficom.fi/en/transport/road/exchange-foreign-driving-licence) \u2014 the Finnish Transport and Communications Agency that handles driving licenses in Finland.",
+    "sources": [],
+    "confidence": 0.85,
+    "timestamp": "2026-08-22T09:17:08.820697",
+    "user_feedback": null,
+    "admin_score": null,
+    "admin_notes": "",
+    "task_id": "permit_01",
+    "phase": "before_arrival"
+  },
+  {
+    "id": "qa_9e3d73c1",
+    "question": "hello",
+    "answer": "Hello! \ud83d\udc4b Welcome! I'm your relocation assistant, here to help you navigate your move to Helsinki, Finland for your studies.\n\nI can guide you through the permit process and everything you need to do **before your arrival**. Feel free to ask me any questions about your student residence permit, required documents, or next steps \u2014 I'm here to help!\n\nFor official information, you can always refer to [Migri](https://migri.fi/en) (Finnish Immigration Service) as your primary resource.",
+    "sources": [],
+    "confidence": 0.85,
+    "timestamp": "2026-08-22T10:55:34.704394",
+    "user_feedback": null,
+    "admin_score": null,
+    "admin_notes": "",
+    "task_id": "permit_01",
+    "phase": "before_arrival"
   }
 ]
