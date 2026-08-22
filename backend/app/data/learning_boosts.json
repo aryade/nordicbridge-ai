@@ -1,0 +1,26 @@
+[
+  {
+    "id": "boost_001",
+    "pattern_keywords": ["driving", "license", "exchange", "indian"],
+    "pattern_description": "Questions about exchanging Indian driving licenses to Finnish licenses",
+    "boosted_task_ids": ["traficom_(finnish_transport_and_communications_agency)"],
+    "weight_multiplier": 1.8,
+    "confidence": 0.92,
+    "created_from_qa_ids": ["qa_e1219736"],
+    "admin_approved": true,
+    "created_timestamp": "2026-08-22T03:39:58.802725",
+    "usage_count": 0
+  },
+  {
+    "id": "boost_002",
+    "pattern_keywords": ["language", "finnish", "learn", "course"],
+    "pattern_description": "Questions about learning Finnish language courses and resources",
+    "boosted_task_ids": ["espoo_adult_education_services"],
+    "weight_multiplier": 1.6,
+    "confidence": 0.85,
+    "created_from_qa_ids": [],
+    "admin_approved": true,
+    "created_timestamp": "2026-08-22T03:39:58.802725",
+    "usage_count": 0
+  }
+]

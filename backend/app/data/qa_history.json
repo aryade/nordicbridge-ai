@@ -1,0 +1,250 @@
+[
+  {
+    "id": "qa_e1219736",
+    "question": "How do I exchange my Indian driving license for a Finnish one?",
+    "answer": "Exchange your Indian driving licence for Finnish one. Must start within 12 months of residence. Finnish driving tests can be taken in English at most driving schools. Contact local driving school (autokoulu) to arrange lessons and theory/practical exams.",
+    "sources": [
+      {
+        "authority": "Traficom (Finnish Transport and Communications Agency)",
+        "title": "Exchange foreign driving licence",
+        "url": "https://traficom.fi/en/driving-licence"
+      },
+      {
+        "authority": "Traficom (Finnish Transport and Communications Agency)",
+        "title": "Take driving lessons and tests in Finland",
+        "url": "https://traficom.fi/en/driving-lessons"
+      }
+    ],
+    "confidence": 0.9,
+    "timestamp": "2026-08-22T03:39:58.767491",
+    "user_feedback": true,
+    "admin_score": 5,
+    "admin_notes": "High-quality answer with official sources"
+  },
+  {
+    "id": "qa_374691ec",
+    "question": "What do I need to know about Finnish healthcare?",
+    "answer": "I'm unable to generate an answer at this time. Please try again later.",
+    "sources": [],
+    "confidence": 0.5,
+    "timestamp": "2026-08-22T03:57:14.283728",
+    "user_feedback": null,
+    "admin_score": 5,
+    "admin_notes": "Excellent Claude answer"
+  },
+  {
+    "id": "qa_9cb89498",
+    "question": "hello",
+    "answer": "I'm unable to generate an answer at this time. Please try again later.",
+    "sources": [],
+    "confidence": 0.5,
+    "timestamp": "2026-08-22T03:58:19.851513",
+    "user_feedback": null,
+    "admin_score": null,
+    "admin_notes": ""
+  },
+  {
+    "id": "qa_a6242673",
+    "question": "What is the process for getting a residence permit in Finland?",
+    "answer": "I'm unable to generate an answer at this time. Please try again later.",
+    "sources": [],
+    "confidence": 0.5,
+    "timestamp": "2026-08-22T04:01:37.881492",
+    "user_feedback": null,
+    "admin_score": null,
+    "admin_notes": ""
+  },
+  {
+    "id": "qa_60bcca68",
+    "question": "What is the process for getting a residence permit in Finland as an Indian professional?",
+    "answer": "I'm unable to generate an answer at this time. Please try again later.",
+    "sources": [],
+    "confidence": 0.5,
+    "timestamp": "2026-08-22T04:02:06.452541",
+    "user_feedback": null,
+    "admin_score": null,
+    "admin_notes": ""
+  },
+  {
+    "id": "qa_6379f3f8",
+    "question": "What is the process for getting a residence permit in Finland as an Indian professional?",
+    "answer": "Unable to generate answer: Error code: 401 - {'type': 'error', 'error': {'type': 'authentication_error', 'message': 'Invalid authentication'}, 'request_id': None}",
+    "sources": [],
+    "confidence": 0.5,
+    "timestamp": "2026-08-22T04:03:12.418073",
+    "user_feedback": null,
+    "admin_score": null,
+    "admin_notes": ""
+  },
+  {
+    "id": "qa_83cbb60e",
+    "question": "What is the process for getting a residence permit in Finland as an Indian professional?",
+    "answer": "Unable to generate answer: Error code: 401 - {'type': 'error', 'error': {'type': 'authentication_error', 'message': 'Invalid authentication'}, 'request_id': None}",
+    "sources": [],
+    "confidence": 0.5,
+    "timestamp": "2026-08-22T04:08:06.861189",
+    "user_feedback": null,
+    "admin_score": null,
+    "admin_notes": ""
+  },
+  {
+    "id": "qa_c868d8ae",
+    "question": "What is the process for getting a residence permit in Finland as an Indian professional?",
+    "answer": "Unable to generate answer: Error code: 401 - {'type': 'error', 'error': {'type': 'authentication_error', 'message': 'Invalid authentication'}, 'request_id': None}",
+    "sources": [],
+    "confidence": 0.5,
+    "timestamp": "2026-08-22T04:10:06.280258",
+    "user_feedback": null,
+    "admin_score": null,
+    "admin_notes": ""
+  },
+  {
+    "id": "qa_4a95328c",
+    "question": "What is the process for getting a residence permit in Finland as an Indian professional?",
+    "answer": "Apply for an **employed person's residence permit (ty\u00f6ntekij\u00e4n oleskelulupa)** through the **Finnish Immigration Service (Migri)** at migri.fi, typically requiring a valid job offer, employer's commitment, and supporting documents like passport and qualifications. The process involves both you and your employer submitting applications, with decisions usually taking 1\u20133 months. Once approved and you arrive in Finland, register your address with the **Digital and Population Data Services Agency (DVV)** and obtain a personal identity code, which is needed for banking, taxation (Vero), and social benefits (Kela).",
+    "sources": [],
+    "confidence": 0.85,
+    "timestamp": "2026-08-22T04:12:05.370999",
+    "user_feedback": null,
+    "admin_score": null,
+    "admin_notes": ""
+  },
+  {
+    "id": "qa_6421ac44",
+    "question": "How do I open a bank account in Finland?",
+    "answer": "To open a bank account in Finland, you typically need a valid passport, proof of Finnish address, and a Finnish personal identity code (henkil\u00f6tunnus), which you obtain by registering with the Digital and Population Data Services Agency (DVV). Visit your chosen bank in person with these documents, as most major Finnish banks (like OP, Nordea, or S-Pankki) require an appointment for new account openings. Note that some banks may have additional requirements for non-EU nationals, so verify current requirements directly with your chosen bank or check the Finnish Financial Supervisory Authority (Finanssivalvonta) website at finanssivalvonta.fi.",
+    "sources": [],
+    "confidence": 0.85,
+    "timestamp": "2026-08-22T04:13:06.852055",
+    "user_feedback": null,
+    "admin_score": 5,
+    "admin_notes": "Excellent answer"
+  },
+  {
+    "id": "qa_3b6bdc23",
+    "question": "hello",
+    "answer": "Hello! Welcome! I'm your Finnish relocation assistant, here to help Indian professionals navigate moving to Finland. Feel free to ask me any questions about visas, residence permits, registration, taxes, healthcare, or anything else related to relocating to Finland \u2014 I'm happy to help!",
+    "sources": [],
+    "confidence": 0.85,
+    "timestamp": "2026-08-22T04:14:58.885575",
+    "user_feedback": null,
+    "admin_score": null,
+    "admin_notes": ""
+  },
+  {
+    "id": "qa_29a79f51",
+    "question": "I am student need to move in find for my masters degree , help me to know what are the things need to move finland as a student visa",
+    "answer": "To move to Finland as a student, you need to apply for a **residence permit for studies** through **Migri (Finnish Immigration Service)** at migri.fi, which requires proof of admission from a Finnish university, proof of sufficient funds (approx. \u20ac560/month), valid passport, and health insurance. Once in Finland, register your address with **DVV (Digital and Population Data Services Agency)** to get a Finnish personal identity code, and register with **Vero (Tax Administration)** for a tax number if you plan to work part-time. Additionally, check your eligibility for housing or study benefits through **Kela (Social Insurance Institution)**, as some international students may qualify for housing allowance.",
+    "sources": [],
+    "confidence": 0.85,
+    "timestamp": "2026-08-22T04:19:06.906191",
+    "user_feedback": null,
+    "admin_score": null,
+    "admin_notes": ""
+  },
+  {
+    "id": "qa_8896461e",
+    "question": "send me the link to apply",
+    "answer": "I'd be happy to help, but could you clarify what you'd like to apply for? For example, are you looking to apply for a **residence permit** (Migri \u2013 migri.fi), **personal identity code** (DVV \u2013 dvv.fi), **tax card** (Vero \u2013 vero.fi), **social benefits** (Kela \u2013 kela.fi), or something else? Please specify so I can direct you to the correct official link.",
+    "sources": [],
+    "confidence": 0.85,
+    "timestamp": "2026-08-22T04:19:38.955343",
+    "user_feedback": null,
+    "admin_score": null,
+    "admin_notes": ""
+  },
+  {
+    "id": "qa_164cbda8",
+    "question": "residence permit for studies",
+    "answer": "To study in Finland, you need to apply for a **residence permit for studies** through **Migri** (Finnish Immigration Service) at migri.fi \u2014 apply online before arriving in Finland. You'll need an acceptance letter from a Finnish educational institution, proof of sufficient funds (approximately \u20ac560/month), and valid health insurance. Once in Finland, register your address with **DVV** (Digital and Population Data Services Agency) to get a Finnish personal identity code, which unlocks access to services like **Kela** (social benefits) and **Vero** (tax administration).",
+    "sources": [],
+    "confidence": 0.85,
+    "timestamp": "2026-08-22T04:20:24.628157",
+    "user_feedback": null,
+    "admin_score": null,
+    "admin_notes": ""
+  },
+  {
+    "id": "qa_d15f7eb2",
+    "question": "How do I apply for a residence permit for studies in Finland?",
+    "answer": "Apply for a student residence permit through **[Migri's Enter Finland online service](https://enterfinland.fi/eServices)** before arriving in Finland. You'll need an acceptance letter from a Finnish educational institution, proof of sufficient funds (approximately \u20ac560/month), and valid health insurance. For full application requirements and guidelines, visit **[Migri's student permit page](https://migri.fi/en/residence-permit-for-studies)**.",
+    "sources": [],
+    "confidence": 0.85,
+    "timestamp": "2026-08-22T04:23:23.065894",
+    "user_feedback": null,
+    "admin_score": null,
+    "admin_notes": ""
+  },
+  {
+    "id": "qa_2aff7c42",
+    "question": "residence permit for studies",
+    "answer": "Indian students admitted to a Finnish higher education institution must apply for a **residence permit for studies** through [Migri](https://migri.fi/en/residence-permit-for-studies) before arriving in Finland. You can apply online via the [Enter Finland](https://enterfinland.fi/eServices) portal, and you'll need proof of admission, sufficient funds (approximately \u20ac560/month), and valid health insurance. Processing typically takes 1\u20133 months, so apply well in advance of your studies starting.",
+    "sources": [],
+    "confidence": 0.85,
+    "timestamp": "2026-08-22T04:24:38.993193",
+    "user_feedback": null,
+    "admin_score": null,
+    "admin_notes": ""
+  },
+  {
+    "id": "qa_7c3339af",
+    "question": "How do I apply for a residence permit for studies?",
+    "answer": "Apply for a student residence permit through **[Migri's Enter Finland online service](https://migri.fi/en/residence-permit-for-studies)** before arriving in Finland. You'll need a valid passport, proof of acceptance from a Finnish educational institution, proof of sufficient funds (approximately \u20ac560/month), and health insurance. Processing typically takes 1\u20133 months, so apply well in advance of your study start date.",
+    "sources": [],
+    "confidence": 0.85,
+    "timestamp": "2026-08-22T04:26:36.550538",
+    "user_feedback": null,
+    "admin_score": null,
+    "admin_notes": ""
+  },
+  {
+    "id": "qa_9833c1ae",
+    "question": "I am student need to move in find for my masters degree , help me to know what are the things need to move finland as a student visa",
+    "answer": "To move to Finland as a student, you need to apply for a **residence permit for studies** (not a visa) through [Migri](https://migri.fi/en/residence-permit-for-studies). Key documents required include: a valid passport, proof of acceptance from a Finnish university, proof of sufficient funds (approx. \u20ac560/month), and proof of fee payment or scholarship if applicable.\n\nYou can apply online via [Enter Finland](https://enterfinland.fi/eServices) before arriving, and once in Finland, register your address with [DVV (Digital and Population Data Services Agency)](https://dvv.fi/en/registration-of-moves) and apply for a **Finnish Personal Identity Code**. Also register with [Kela](https://www.kela.fi/web/en) to check your eligibility for student benefits.",
+    "sources": [],
+    "confidence": 0.85,
+    "timestamp": "2026-08-22T04:28:13.482567",
+    "user_feedback": null,
+    "admin_score": null,
+    "admin_notes": ""
+  },
+  {
+    "id": "qa_57a2c787",
+    "question": "Can I do this before arriving?",
+    "answer": "You **cannot fully open a Finnish bank account before arriving** in Finland, as most banks require you to visit a branch in person with your Finnish personal identity code (henkil\u00f6tunnus) and valid ID. However, you can research banks in advance and some digital banks (like Holvi or S-Pankki) may allow preliminary registration online.\n\nCheck [DVV](https://dvv.fi/en/personal-identity-code) for registering your personal identity code upon arrival, as this is required before opening a bank account.",
+    "sources": [],
+    "confidence": 0.85,
+    "timestamp": "2026-08-22T06:24:47.249833",
+    "user_feedback": null,
+    "admin_score": null,
+    "admin_notes": "",
+    "task_id": "bank_01",
+    "phase": "first_week"
+  },
+  {
+    "id": "qa_675c8f22",
+    "question": "Test feedback",
+    "answer": "I'm not sure what specific relocation topic you'd like help with based on \"Test feedback.\" Please ask a specific question about moving to Finland \u2014 such as visa applications, residence permits, tax registration, or social benefits \u2014 and I'll provide a clear answer with official sources like [Migri](https://migri.fi/en), [Vero](https://vero.fi/en), or [Kela](https://www.kela.fi/en).",
+    "sources": [],
+    "confidence": 0.85,
+    "timestamp": "2026-08-22T06:24:57.069708",
+    "user_feedback": true,
+    "admin_score": null,
+    "admin_notes": "",
+    "task_id": null,
+    "phase": null
+  },
+  {
+    "id": "qa_75684075",
+    "question": "This should still work even if Claude fails",
+    "answer": "I notice your question doesn't contain a specific housing-related query. Could you please clarify what you'd like to know about housing in Finland before your arrival?\n\nIn the meantime, here are key official resources for housing information:\n\n- [DVV - Digital and Population Data Services Agency](https://dvv.fi/en) - for registering your address in Finland\n- [Migri](https://migri.fi/en) - for residence permit related queries\n\nPlease rephrase your question and I'll be happy to help!",
+    "sources": [],
+    "confidence": 0.85,
+    "timestamp": "2026-08-22T06:25:16.764871",
+    "user_feedback": null,
+    "admin_score": null,
+    "admin_notes": "",
+    "task_id": "housing_01",
+    "phase": "before_arrival"
+  }
+]
