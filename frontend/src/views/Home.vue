@@ -16,18 +16,6 @@
           Finnish workplace culture.
         </p>
 
-        <!-- Health Status -->
-        <div class="mb-8 p-4 bg-slate-50 rounded-lg">
-          <p class="text-sm text-slate-600">
-            <span v-if="backendHealth" class="text-green-600 font-semibold">
-              ✓ Backend connected
-            </span>
-            <span v-else class="text-orange-600 font-semibold">
-              ⚠️ Backend connecting...
-            </span>
-          </p>
-        </div>
-
         <!-- CTA Button -->
         <button
           @click="showQuestionnaire = true"
@@ -99,27 +87,15 @@
 </template>
 
 <script setup lang="ts">
-import { ref, onMounted } from 'vue'
-import { checkHealth } from '../services/api'
+import { ref } from 'vue'
 import { useRoadmapStore } from '../stores/roadmapStore'
 import OnboardingForm from '../components/OnboardingForm.vue'
 import type { UserProfile } from '../services/api'
 
 const store = useRoadmapStore()
 const showQuestionnaire = ref(false)
-const backendHealth = ref(false)
 const loading = ref(false)
 const error = ref<string | null>(null)
-
-onMounted(async () => {
-  try {
-    await checkHealth()
-    backendHealth.value = true
-  } catch (err) {
-    console.warn('Backend health check failed:', err)
-    backendHealth.value = false
-  }
-})
 
 async function handleQuestionnaireSubmit(profile: UserProfile) {
   loading.value = true
