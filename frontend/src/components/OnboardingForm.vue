@@ -2,7 +2,7 @@
   <div
     class="fixed inset-0 bg-black bg-opacity-50 flex items-center justify-center p-4 z-50 overflow-y-auto"
   >
-    <div class="bg-white rounded-lg shadow-xl max-w-2xl w-full p-8 my-8">
+    <div class="bg-white rounded-lg shadow-xl max-w-2xl w-full p-4 sm:p-8 my-8">
       <h2 class="text-2xl font-bold text-slate-900 mb-6">
         Let's Personalize Your Roadmap
       </h2>
@@ -151,19 +151,19 @@
         </div>
 
         <!-- Buttons -->
-        <div class="flex gap-3 justify-end pt-4 border-t">
+        <div class="flex flex-col sm:flex-row gap-3 justify-end pt-4 border-t">
           <button
             type="button"
             @click="$emit('close')"
             :disabled="isSubmitting"
-            class="px-6 py-2 border border-slate-300 rounded-lg text-slate-900 hover:bg-slate-50 transition-colors disabled:opacity-50 disabled:cursor-not-allowed"
+            class="px-4 sm:px-6 py-2 border border-slate-300 rounded-lg text-slate-900 hover:bg-slate-50 transition-colors disabled:opacity-50 disabled:cursor-not-allowed order-2 sm:order-1"
           >
             Cancel
           </button>
           <button
             type="submit"
             :disabled="!isFormValid || isSubmitting"
-            class="px-6 py-2 bg-blue-600 text-white rounded-lg hover:bg-blue-700 transition-colors disabled:opacity-50 disabled:cursor-not-allowed"
+            class="px-4 sm:px-6 py-2 bg-blue-600 text-white rounded-lg hover:bg-blue-700 transition-colors disabled:opacity-50 disabled:cursor-not-allowed order-1 sm:order-2"
           >
             {{ isSubmitting ? 'Generating...' : 'Generate My Roadmap' }}
           </button>

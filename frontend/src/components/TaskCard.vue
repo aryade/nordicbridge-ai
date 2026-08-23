@@ -1,16 +1,16 @@
 <template>
   <div
-    class="bg-white rounded-lg shadow p-6 mb-4 border-l-4 border-blue-500 cursor-pointer hover:shadow-lg transition-shadow"
+    class="bg-white rounded-lg shadow p-4 sm:p-6 mb-4 border-l-4 border-blue-500 cursor-pointer hover:shadow-lg transition-shadow"
     @click="viewDetails"
   >
     <!-- Header -->
-    <div class="flex items-start justify-between mb-4">
+    <div class="flex flex-col sm:flex-row sm:items-start sm:justify-between gap-3 mb-4">
       <div class="flex-1">
-        <h3 class="text-lg font-semibold text-slate-900 mb-1">{{ task.title }}</h3>
-        <p class="text-sm text-slate-600">{{ task.description }}</p>
+        <h3 class="text-base sm:text-lg font-semibold text-slate-900 mb-1">{{ task.title }}</h3>
+        <p class="text-xs sm:text-sm text-slate-600">{{ task.description }}</p>
       </div>
       <span
-        class="inline-block px-3 py-1 text-xs font-semibold rounded-full ml-4"
+        class="inline-block px-3 py-1 text-xs font-semibold rounded-full whitespace-nowrap"
         :class="getCategoryBadgeClass()"
       >
         {{ getCategoryLabel() }}
@@ -18,7 +18,7 @@
     </div>
 
     <!-- Task Details Grid -->
-    <div class="grid grid-cols-1 md:grid-cols-2 gap-4 mb-4 text-sm">
+    <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 sm:gap-4 mb-4 text-xs sm:text-sm">
       <div>
         <p class="text-slate-500 font-medium">Authority</p>
         <p class="text-slate-900">{{ task.source.authority }}</p>
@@ -35,7 +35,7 @@
         :href="task.source.url"
         target="_blank"
         rel="noopener noreferrer"
-        class="text-blue-600 hover:text-blue-800 text-sm font-medium inline-flex items-center gap-1"
+        class="text-blue-600 hover:text-blue-800 text-xs sm:text-sm font-medium inline-flex items-center gap-1"
       >
         View official source →
       </a>
@@ -52,7 +52,7 @@
     <div class="flex gap-2 pt-4 border-t">
       <button
         @click="toggleComplete"
-        class="flex-1 px-4 py-2 rounded text-sm font-medium transition-colors"
+        class="flex-1 px-4 py-2 rounded text-xs sm:text-sm font-medium transition-colors"
         :class="
           isComplete
             ? 'bg-green-100 text-green-800 hover:bg-green-200'

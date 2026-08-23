@@ -1,13 +1,13 @@
 <template>
-  <div v-if="roadmapData" class="py-8 px-4 sm:px-6 lg:px-8">
+  <div v-if="roadmapData" class="py-6 px-4 sm:py-8 sm:px-6 lg:px-8">
     <!-- Header with Profile Summary -->
-    <div class="max-w-6xl mx-auto mb-8">
-      <div class="bg-white rounded-lg shadow-lg p-8">
-        <div class="mb-6">
-          <h1 class="text-3xl font-bold text-slate-900 mb-2">
+    <div class="max-w-6xl mx-auto mb-6 sm:mb-8">
+      <div class="bg-white rounded-lg shadow-lg p-4 sm:p-8">
+        <div class="mb-4 sm:mb-6">
+          <h1 class="text-2xl sm:text-3xl font-bold text-slate-900 mb-2">
             Your Relocation Roadmap
           </h1>
-          <p class="text-slate-600">
+          <p class="text-sm sm:text-base text-slate-600">
             Personalized guidance for
             {{ roadmapData.profile.nationality }} professionals relocating to
             {{ roadmapData.profile.destination }}
@@ -15,7 +15,7 @@
         </div>
 
         <!-- Profile Summary -->
-        <div class="grid grid-cols-2 md:grid-cols-4 gap-4 mb-6 text-sm">
+        <div class="grid grid-cols-2 md:grid-cols-4 gap-3 sm:gap-4 mb-4 sm:mb-6 text-xs sm:text-sm">
           <div>
             <p class="text-slate-500 font-medium">Purpose</p>
             <p class="text-slate-900 capitalize">{{ roadmapData.profile.purpose }}</p>
@@ -39,8 +39,8 @@
         <!-- Progress Bar -->
         <div class="mb-4">
           <div class="flex justify-between items-center mb-2">
-            <p class="text-sm font-semibold text-slate-900">Progress</p>
-            <p class="text-sm font-semibold text-blue-600">
+            <p class="text-xs sm:text-sm font-semibold text-slate-900">Progress</p>
+            <p class="text-xs sm:text-sm font-semibold text-blue-600">
               {{ completedCount }} / {{ totalCount }}
             </p>
           </div>
@@ -56,13 +56,13 @@
     </div>
 
     <!-- Phase Filters -->
-    <div class="max-w-6xl mx-auto mb-8">
+    <div class="max-w-6xl mx-auto mb-6 sm:mb-8">
       <div class="flex gap-2 overflow-x-auto pb-2">
         <button
           v-for="phase in phases"
           :key="phase"
           @click="selectedPhase = phase"
-          class="px-4 py-2 rounded-full font-medium whitespace-nowrap transition-colors"
+          class="px-3 sm:px-4 py-2 rounded-full font-medium whitespace-nowrap transition-colors text-xs sm:text-sm"
           :class="
             selectedPhase === phase
               ? 'bg-blue-600 text-white'
@@ -77,7 +77,7 @@
     <!-- Tasks -->
     <div class="max-w-6xl mx-auto">
       <div v-if="filteredTasks.length > 0">
-        <p class="text-sm text-slate-600 mb-4">
+        <p class="text-xs sm:text-sm text-slate-600 mb-4">
           {{ filteredTasks.length }} tasks for
           {{ getPhaseLabel(selectedPhase) }}
         </p>
@@ -91,18 +91,18 @@
           />
         </div>
       </div>
-      <div v-else class="bg-white rounded-lg shadow p-8 text-center">
-        <p class="text-slate-500">
+      <div v-else class="bg-white rounded-lg shadow p-6 sm:p-8 text-center">
+        <p class="text-sm sm:text-base text-slate-500">
           No tasks for {{ getPhaseLabel(selectedPhase) }} yet.
         </p>
       </div>
     </div>
 
     <!-- Back to Home -->
-    <div class="max-w-6xl mx-auto mt-8">
+    <div class="max-w-6xl mx-auto mt-6 sm:mt-8">
       <button
         @click="goHome"
-        class="text-blue-600 hover:text-blue-800 font-medium inline-flex items-center gap-1"
+        class="text-blue-600 hover:text-blue-800 font-medium inline-flex items-center gap-1 text-sm sm:text-base"
       >
         ← Start over
       </button>
@@ -111,9 +111,9 @@
 
   <!-- Loading State -->
   <div v-else class="flex items-center justify-center min-h-screen">
-    <div class="text-center">
+    <div class="text-center px-4">
       <div class="animate-spin rounded-full h-12 w-12 border-b-2 border-blue-600 mx-auto mb-4"></div>
-      <p class="text-slate-600">Generating your roadmap...</p>
+      <p class="text-sm sm:text-base text-slate-600">Generating your roadmap...</p>
     </div>
   </div>
 </template>
