@@ -1,5 +1,9 @@
 <template>
-  <div class="py-8 sm:py-12 px-4 sm:px-6 lg:px-8">
+  <div>
+    <!-- Flow Progress Indicator -->
+    <FlowProgress :current-step="'home'" />
+
+    <div class="py-8 sm:py-12 px-4 sm:px-6 lg:px-8">
     <!-- Hero Section -->
     <section class="max-w-3xl mx-auto text-center mb-12 sm:mb-16">
       <div class="bg-white rounded-lg shadow-lg p-6 sm:p-8 md:p-12">
@@ -83,6 +87,7 @@
       @close="showQuestionnaire = false"
       @submit="handleQuestionnaireSubmit"
     />
+    </div>
   </div>
 </template>
 
@@ -90,6 +95,7 @@
 import { ref } from 'vue'
 import { useRoadmapStore } from '../stores/roadmapStore'
 import OnboardingForm from '../components/OnboardingForm.vue'
+import FlowProgress from '../components/FlowProgress.vue'
 import type { UserProfile } from '../services/api'
 
 const store = useRoadmapStore()
@@ -105,7 +111,7 @@ async function handleQuestionnaireSubmit(profile: UserProfile) {
     const roadmap = await store.submitAndGenerateRoadmap(profile)
     console.log('Roadmap generated successfully:', roadmap)
     showQuestionnaire.value = false
-    window.location.hash = '#/roadmap'
+    window.location.hash = '#/personalization'
   } catch (err: any) {
     const errorMsg = err.response?.data?.detail || err.message || 'Failed to generate roadmap'
     error.value = errorMsg

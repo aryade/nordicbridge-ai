@@ -1,11 +1,15 @@
 <template>
   <div class="chat-view">
+    <!-- Flow Progress -->
+    <FlowProgress :current-step="'chat'" />
+
     <header class="chat-header">
       <div class="header-content">
         <h1>IndoFinn Chat</h1>
         <p>Ask any questions about relocating to Finland</p>
       </div>
       <div class="nav-links">
+        <a href="#/learning" class="learning-link">📚 Learning System</a>
         <a href="#/admin" class="admin-link">Admin Dashboard</a>
       </div>
     </header>
@@ -16,6 +20,7 @@
 
 <script setup lang="ts">
 import ChatInterface from '../components/ChatInterface.vue'
+import FlowProgress from '../components/FlowProgress.vue'
 </script>
 
 <style scoped>
@@ -52,6 +57,7 @@ import ChatInterface from '../components/ChatInterface.vue'
   gap: 1rem;
 }
 
+.learning-link,
 .admin-link {
   color: white;
   text-decoration: none;
@@ -62,6 +68,7 @@ import ChatInterface from '../components/ChatInterface.vue'
   font-size: 0.9rem;
 }
 
+.learning-link:hover,
 .admin-link:hover {
   background: white;
   color: #667eea;
@@ -80,11 +87,14 @@ import ChatInterface from '../components/ChatInterface.vue'
 
   .nav-links {
     width: 100%;
+    flex-wrap: wrap;
   }
 
+  .learning-link,
   .admin-link {
     flex: 1;
     text-align: center;
+    min-width: 150px;
   }
 }
 </style>

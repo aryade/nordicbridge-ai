@@ -1,7 +1,10 @@
 <template>
   <div v-if="roadmapData" class="py-6 px-4 sm:py-8 sm:px-6 lg:px-8">
+    <!-- Flow Progress Indicator -->
+    <FlowProgress :current-step="'roadmap'" />
+
     <!-- Header with Profile Summary -->
-    <div class="max-w-6xl mx-auto mb-6 sm:mb-8">
+    <div class="max-w-6xl mx-auto mb-6 sm:mb-8 mt-6 sm:mt-8">
       <div class="bg-white rounded-lg shadow-lg p-4 sm:p-8">
         <div class="mb-4 sm:mb-6">
           <h1 class="text-2xl sm:text-3xl font-bold text-slate-900 mb-2">
@@ -122,6 +125,7 @@
 import { computed, ref, onMounted } from 'vue'
 import { useRoadmapStore } from '../stores/roadmapStore'
 import TaskCard from '../components/TaskCard.vue'
+import FlowProgress from '../components/FlowProgress.vue'
 
 const store = useRoadmapStore()
 const roadmapData = computed(() => store.roadmapData)

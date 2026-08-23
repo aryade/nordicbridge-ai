@@ -1,6 +1,9 @@
 <template>
   <div v-if="task" class="py-6 px-4 sm:py-8 sm:px-6 lg:px-8 bg-gradient-to-b from-slate-50 to-white min-h-screen">
-    <div class="max-w-3xl mx-auto">
+    <!-- Flow Progress Indicator -->
+    <FlowProgress :current-step="'task'" />
+
+    <div class="max-w-3xl mx-auto mt-6 sm:mt-8">
       <!-- Back Button -->
       <button
         @click="goBack"
@@ -158,6 +161,7 @@
 import { computed } from 'vue'
 import { useRoadmapStore } from '../stores/roadmapStore'
 import { useChatStore } from '../stores/chatStore'
+import FlowProgress from '../components/FlowProgress.vue'
 
 const store = useRoadmapStore()
 const chatStore = useChatStore()
