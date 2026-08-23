@@ -2,6 +2,7 @@ import { defineStore } from 'pinia'
 import { ref } from 'vue'
 import type { UserProfile } from '../services/api'
 import { submitQuestionnaire } from '../services/api'
+import { generateMockRoadmap } from '../services/mockRoadmap'
 
 export const useRoadmapStore = defineStore('roadmap', () => {
   const userProfile = ref<UserProfile | null>(null)
@@ -9,6 +10,7 @@ export const useRoadmapStore = defineStore('roadmap', () => {
   const roadmapData = ref<any>(null)
   const loading = ref(false)
   const error = ref<string | null>(null)
+  const isOfflineMode = ref(false)
   const completedTasks = ref<Set<string>>(new Set())
 
   function setUserProfile(profile: UserProfile) {
@@ -50,6 +52,7 @@ export const useRoadmapStore = defineStore('roadmap', () => {
   async function submitAndGenerateRoadmap(profile: UserProfile) {
     setLoading(true)
     setError(null)
+    isOfflineMode.value = false
     try {
       const roadmap = await submitQuestionnaire(profile)
       setRoadmapId(roadmap.id)
@@ -58,9 +61,14 @@ export const useRoadmapStore = defineStore('roadmap', () => {
       completedTasks.value.clear()
       return roadmap
     } catch (err: any) {
-      const message = err.response?.data?.detail || err.message || 'Failed to generate roadmap'
-      setError(message)
-      throw err
+      console.warn('Backend unavailable, using offline mock data:', err.message)
+      const mockRoadmap = generateMockRoadmap(profile)
+      setRoadmapId(mockRoadmap.id)
+      setRoadmapData(mockRoadmap)
+      setUserProfile(profile)
+      completedTasks.value.clear()
+      isOfflineMode.value = true
+      return mockRoadmap
     } finally {
       setLoading(false)
     }
@@ -71,6 +79,7 @@ export const useRoadmapStore = defineStore('roadmap', () => {
     roadmapId.value = null
     roadmapData.value = null
     error.value = null
+    isOfflineMode.value = false
     completedTasks.value.clear()
   }
 
@@ -80,6 +89,7 @@ export const useRoadmapStore = defineStore('roadmap', () => {
     roadmapData,
     loading,
     error,
+    isOfflineMode,
     completedTasks,
     setUserProfile,
     setRoadmapId,
