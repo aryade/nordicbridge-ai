@@ -1,4 +1,4 @@
-# Adding User-Friendly Features to NordicBridge AI
+# Adding User-Friendly Features to IndoFinn AI
 
 This guide shows you where and how to add small UX improvements throughout the codebase.
 

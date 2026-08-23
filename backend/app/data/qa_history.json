@@ -272,5 +272,18 @@
     "admin_notes": "",
     "task_id": "permit_01",
     "phase": "before_arrival"
+  },
+  {
+    "id": "qa_9c575ecb",
+    "question": "Hello",
+    "answer": "Hello! \ud83d\udc4b Welcome! I'm your relocation assistant, here to help you navigate your move to Helsinki, Finland for your studies. I can guide you through the permit process and other important steps before your arrival. Feel free to ask me anything about your student residence permit or relocation journey \u2014 check [Migri](https://migri.fi/en) for official permit information anytime!",
+    "sources": [],
+    "confidence": 0.85,
+    "timestamp": "2026-08-22T11:26:25.654669",
+    "user_feedback": null,
+    "admin_score": null,
+    "admin_notes": "",
+    "task_id": "permit_01",
+    "phase": "before_arrival"
   }
 ]

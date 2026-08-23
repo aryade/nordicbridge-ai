@@ -9,6 +9,7 @@ export const useRoadmapStore = defineStore('roadmap', () => {
   const roadmapData = ref<any>(null)
   const loading = ref(false)
   const error = ref<string | null>(null)
+  const completedTasks = ref<Set<string>>(new Set())
 
   function setUserProfile(profile: UserProfile) {
     userProfile.value = profile
@@ -30,6 +31,22 @@ export const useRoadmapStore = defineStore('roadmap', () => {
     error.value = message
   }
 
+  function markTaskComplete(taskId: string) {
+    completedTasks.value.add(taskId)
+  }
+
+  function unmarkTaskComplete(taskId: string) {
+    completedTasks.value.delete(taskId)
+  }
+
+  function toggleTaskComplete(taskId: string) {
+    if (completedTasks.value.has(taskId)) {
+      completedTasks.value.delete(taskId)
+    } else {
+      completedTasks.value.add(taskId)
+    }
+  }
+
   async function submitAndGenerateRoadmap(profile: UserProfile) {
     setLoading(true)
     setError(null)
@@ -38,6 +55,7 @@ export const useRoadmapStore = defineStore('roadmap', () => {
       setRoadmapId(roadmap.id)
       setRoadmapData(roadmap)
       setUserProfile(profile)
+      completedTasks.value.clear()
       return roadmap
     } catch (err: any) {
       const message = err.response?.data?.detail || err.message || 'Failed to generate roadmap'
@@ -53,6 +71,7 @@ export const useRoadmapStore = defineStore('roadmap', () => {
     roadmapId.value = null
     roadmapData.value = null
     error.value = null
+    completedTasks.value.clear()
   }
 
   return {
@@ -61,11 +80,15 @@ export const useRoadmapStore = defineStore('roadmap', () => {
     roadmapData,
     loading,
     error,
+    completedTasks,
     setUserProfile,
     setRoadmapId,
     setRoadmapData,
     setLoading,
     setError,
+    markTaskComplete,
+    unmarkTaskComplete,
+    toggleTaskComplete,
     submitAndGenerateRoadmap,
     reset,
   }

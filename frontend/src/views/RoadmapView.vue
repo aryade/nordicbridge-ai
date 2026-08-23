@@ -126,7 +126,7 @@ import TaskCard from '../components/TaskCard.vue'
 const store = useRoadmapStore()
 const roadmapData = computed(() => store.roadmapData)
 const selectedPhase = ref('before_arrival')
-const completedTasks = ref<Set<string>>(new Set())
+const completedTasks = computed(() => store.completedTasks)
 
 const phases = computed(() => {
   if (!roadmapData.value?.phases) return []
@@ -173,11 +173,7 @@ function formatDate(dateStr: string): string {
 }
 
 function toggleTaskComplete(taskId: string) {
-  if (completedTasks.value.has(taskId)) {
-    completedTasks.value.delete(taskId)
-  } else {
-    completedTasks.value.add(taskId)
-  }
+  store.toggleTaskComplete(taskId)
 }
 
 function goHome() {

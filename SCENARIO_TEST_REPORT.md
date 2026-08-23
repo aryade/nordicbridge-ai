@@ -1,4 +1,4 @@
-# NordicBridge AI - End-to-End Scenario Test Report
+# IndoFinn AI - End-to-End Scenario Test Report
 **Test Date:** August 21, 2026  
 **Scenario:** India-to-Espoo Work Professional with Driving Licence  
 **Test Status:** ✅ Partial Pass (MVP Features Only)
@@ -18,7 +18,7 @@ This scenario test validates the core user journey for an Indian software engine
 
 ## Detailed Scenario Walkthrough
 
-### STEP 1: User Opens NordicBridge AI ✅
+### STEP 1: User Opens IndoFinn AI ✅
 
 **Result:** ✅ **PASS**
 - Landing page loads correctly

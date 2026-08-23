@@ -1,4 +1,4 @@
-# NordicBridge AI - Chat MVP Demo Guide
+# IndoFinn AI - Chat MVP Demo Guide
 **Status:** ✅ Complete and Running
 **Deadline:** 3 PM Aug 22 (15+ hours remaining)
 
@@ -171,7 +171,7 @@ Stats dashboard updates (success rate, avg score, top questions)
 
 **Comparison Slide:**
 ```
-Generic ChatGPT                    | NordicBridge AI
+Generic ChatGPT                    | IndoFinn AI
 "I think you might need..."        | "According to Migri..."
 "Maybe contact the city?"          | "City of Espoo: https://..."
 "You could try..."                 | "Confidence: 95%"

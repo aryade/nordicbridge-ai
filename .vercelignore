@@ -1,0 +1,8 @@
+backend
+e2e
+.git
+.gitignore
+*.md
+.env
+.env.local
+node_modules

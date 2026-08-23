@@ -1,4 +1,4 @@
-# NordicBridge AI — Current State vs Target Flow Audit
+# IndoFinn AI — Current State vs Target Flow Audit
 
 ## Current Implementation Status
 
@@ -106,7 +106,7 @@
 - [ ] Deadlines/timing information is clear
 
 **4. Add Contextual Q&A**
-- [ ] TaskDetailView should show "Ask NordicBridge about this" button
+- [ ] TaskDetailView should show "Ask IndoFinn about this" button
 - [ ] Q&A request should include:
   - User profile context
   - Current task ID

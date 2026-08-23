@@ -1,8 +1,8 @@
-# NordicBridge AI — Development Guidelines
+# IndoFinn AI — Development Guidelines
 
 ## Project Overview
 
-NordicBridge AI is an onboarding companion for students, researchers, and professionals relocating between India and Finland. It generates personalized roadmaps covering pre-arrival logistics, first-week/month setup, and cultural onboarding—grounded in official sources (Migri, DVV, Vero, Kela, municipal services, etc.) with clear sourcing, confidence levels, and practical guidance.
+IndoFinn AI is an onboarding companion for students, researchers, and professionals relocating between India and Finland. It generates personalized roadmaps covering pre-arrival logistics, first-week/month setup, and cultural onboarding—grounded in official sources (Migri, DVV, Vero, Kela, municipal services, etc.) with clear sourcing, confidence levels, and practical guidance.
 
 ## Architecture Principles
 

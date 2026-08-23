@@ -1,4 +1,4 @@
-# NordicBridge AI Learning from Interaction System
+# IndoFinn AI Learning from Interaction System
 
 ## Overview
 

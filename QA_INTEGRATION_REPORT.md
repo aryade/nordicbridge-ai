@@ -1,4 +1,4 @@
-# NordicBridge AI - Frontend-Backend Integration QA Report
+# IndoFinn AI - Frontend-Backend Integration QA Report
 **Date:** August 21, 2026  
 **Test Scope:** End-to-end frontend-backend integration testing  
 **Status:** ✅ PASS with Minor Issues
@@ -7,7 +7,7 @@
 
 ## Executive Summary
 
-The NordicBridge AI platform's frontend-backend integration is **fully functional** with one critical bug fixed during testing and one minor type coercion behavior noted. The API correctly processes user profiles, generates personalized roadmaps, and delivers complete source citations.
+The IndoFinn AI platform's frontend-backend integration is **fully functional** with one critical bug fixed during testing and one minor type coercion behavior noted. The API correctly processes user profiles, generates personalized roadmaps, and delivers complete source citations.
 
 ---
 

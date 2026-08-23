@@ -1,4 +1,4 @@
-# NordicBridge AI — P0 Tasks Completion Summary
+# IndoFinn AI — P0 Tasks Completion Summary
 
 ## ✅ All P0 Tasks Completed
 
@@ -82,7 +82,7 @@ Can click tasks to view details
   - Added `setTaskContext()` and `clearTaskContext()` methods
 
 - **`views/TaskDetailView.vue`**:
-  - Added "💬 Ask NordicBridge" button
+  - Added "💬 Ask IndoFinn" button
   - Added `askAboutTask()` function that captures task context and navigates to chat
 
 - **`components/ChatInterface.vue`**:
@@ -228,7 +228,7 @@ Can click tasks to view details
 3. Submit creates personalized roadmap ✓
 4. See 4-phase roadmap (Before Arrival, First Week, First Month, Settling In) ✓
 5. Click task → detail view ✓
-6. Click "Ask NordicBridge" → chat with context ✓
+6. Click "Ask IndoFinn" → chat with context ✓
 7. Type question → get grounded answer with sources ✓
 8. Click 👍 or 👎 → feedback recorded ✓
 ```
