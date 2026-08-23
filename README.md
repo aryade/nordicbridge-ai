@@ -126,7 +126,7 @@ VITE_API_URL=http://localhost:8000
 - **Frontend:** Vue 3, TypeScript, Vite, Tailwind CSS, Pinia
 - **Backend:** Python, FastAPI, Pydantic
 - **Testing:** Pytest (backend), Playwright (E2E)
-- **Styling:** Tailwind CSS
+- **Styling:** Tailwind CSS.
 
 ## Current Limitations
 
