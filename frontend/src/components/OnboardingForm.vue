@@ -2,7 +2,7 @@
   <div
     class="fixed inset-0 bg-black bg-opacity-50 flex items-center justify-center p-4 z-50 overflow-y-auto"
   >
-    <div class="bg-white rounded-lg shadow-xl max-w-2xl w-full p-4 sm:p-8 my-8">
+    <div class="bg-white rounded-lg shadow-xl max-w-2xl w-full p-4 sm:p-8 my-auto max-h-[calc(100vh-2rem)] overflow-y-auto">
       <h2 class="text-2xl font-bold text-slate-900 mb-6">
         Let's Personalize Your Roadmap
       </h2>
