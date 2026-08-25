@@ -285,5 +285,18 @@
     "admin_notes": "",
     "task_id": "permit_01",
     "phase": "before_arrival"
+  },
+  {
+    "id": "qa_363953e9",
+    "question": "how can apply resident permit through megrim, give instruction step by step",
+    "answer": "## Applying for a Residence Permit Through Migri (Step-by-Step)\n\nYou can apply for a student residence permit online through **Enter Finland**, Migri's online application portal. Here are the steps:\n\n---\n\n**Step 1: Create an Account**\n- Go to [Enter Finland](https://enterfinland.fi/eServices) and register with your email address.\n\n**Step 2: Start a New Application**\n- Log in and select **\"Apply for a first residence permit\"**\n- Choose the purpose: **\"Studying\"**\n\n**Step 3: Fill in the Application Form**\n- Enter your personal details, passport information, and study details (university name, acceptance letter info)\n- Upload required documents:\n  - Valid passport\n  - Acceptance letter from your Tampere university\n  - Proof of sufficient funds (approx. \u20ac560/month)\n  - Proof of housing (if available)\n  - Health insurance (if applicable)\n\n**Step 4: Pay the Application Fee**\n- Pay online (approx. **\u20ac350** for a student permit)\n\n**Step 5: Visit the Finnish Mission**\n- Book an appointment at the **Finnish Embassy/Consulate in India** to verify your identity\n- Visit [Finland's Mission in India](https://finlandabroad.fi/web/ind",
+    "sources": [],
+    "confidence": 0.85,
+    "timestamp": "2026-08-25T07:27:01.233811",
+    "user_feedback": null,
+    "admin_score": null,
+    "admin_notes": "",
+    "task_id": "permit_01",
+    "phase": "before_arrival"
   }
 ]
